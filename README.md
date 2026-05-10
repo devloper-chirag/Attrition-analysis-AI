@@ -136,7 +136,7 @@ For deployment, switch to OpenAI or similar API-based models.
 
 ## 👤 Author
 
-**Akash (mr-akash12)**
+**Chirag Ranjan Nayak**
 Data Science & GenAI Enthusiast
 
 ---
